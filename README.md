@@ -2,6 +2,7 @@
 ---
 Descarrega les últimes actualitzacions del repositori remot
 al teu repositori local.
+
 ---
 > git reset --hard origin/main
 ---
