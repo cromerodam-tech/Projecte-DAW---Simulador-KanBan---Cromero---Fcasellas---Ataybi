@@ -1,0 +1,14 @@
+.exemple {
+    margin: auto;
+    width: 40%;
+}
+
+.exemple input {
+    margin: 5px 0 10px 0;
+    display: block;
+}
+
+#llistatTasques {
+    width: 100%;
+    box-sizing: border-box;
+}

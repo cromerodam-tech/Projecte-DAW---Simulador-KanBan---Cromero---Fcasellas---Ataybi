@@ -1,11 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Demo TodoList</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./styles.js"></script>
 </head>
-<body>
-    
+<body onload="llistarTasques()">
+    <div class="exemple">
+        <input type="text" id="tascaInput" placeholder="Llista de tasques"/><br/>
+        <input type="button" onclick="afegirTasca(document.getElementById('tascaInput').value)" value="Afegir tasca"/>
+        <input type="button" onclick="llistarTasques()" value="Llistar tasques"/>
+        <input type="button" onclick="resetejarTasques()" value="Resetejar Tasques" />
+        <input type="text" id="llistatTasques" placeholder="Llistat de tasques"/>
+    </div>
 </body>
 </html>
